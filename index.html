@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cau 1</title>
+    <style>
+        .hide{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">Thông báo tự ẩn trong 5s</div>
+    <div class="content">
+        <div class="strong" id="alert-note">Dòng thông báo này sẽ tự ẩn trong 5s!</div>
+    </div>
+    <script>
+        function hideAlert(){
+            const alertElement = document.getElementById("alert-note");
+            if (alertElement) {
+                alertElement.classList.add('hide');
+            }
+        }
+        document.addEventListener('DOMContentLoaded', (event) => {
+            setTimeout(hideAlert, 2000);
+        })
+    </script>
+</body>
+</html>
